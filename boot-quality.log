@@ -1,0 +1,1106 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------------< com:studyrats >----------------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.0.6:run (default-cli) > test-compile @ studyrats >>>
+[INFO] 
+[INFO] --- jacoco:0.8.14:prepare-agent (default) @ studyrats ---
+[INFO] argLine set to -javaagent:C:\\Users\\diego\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.14\\org.jacoco.agent-0.8.14-runtime.jar=destfile=C:\\Users\\diego\\OneDrive\\Documentos\\workspace-a3\\studyrats\\target\\jacoco.exec
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ studyrats ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 6 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ studyrats ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ studyrats ---
+[INFO] skip non existing resourceDirectory C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ studyrats ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:4.0.6:run (default-cli) < test-compile @ studyrats <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.0.6:run (default-cli) @ studyrats ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:46:14.796-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:46:14.799-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:46:14.842-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-06-09T18:46:14.842-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-06-09T18:46:15.580-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:46:15.673-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 85 ms. Found 10 JPA repository interfaces.
+2026-06-09T18:46:16.208-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:46:16.221-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:46:16.221-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:46:16.261-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1418 ms
+2026-06-09T18:46:16.708-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-06-09T18:46:16.977-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@37631ff7
+2026-06-09T18:46:16.978-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-06-09T18:46:17.043-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:46:17.145-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.062s)
+2026-06-09T18:46:17.162-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:46:17.166-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:46:17.266-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:46:17.321-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-06-09T18:46:17.799-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:46:17.857-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:46:17.871-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:46:18.935-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T18:46:18.985-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:46:19.065-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-09T18:46:19.593-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-09T18:46:19.668-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: dbb86cca-7a79-40a1-8695-1be5c319e23a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-09T18:46:19.678-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-09T18:46:20.215-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-09T18:46:20.220-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Started StudyRatsApplication in 5.778 seconds (process running for 6.185)
+2026-06-09T18:46:31.085-03:00  INFO 33508 --- [StudyRats Global] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-09T18:46:31.086-03:00  INFO 33508 --- [StudyRats Global] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-09T18:46:31.088-03:00  INFO 33508 --- [StudyRats Global] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-06-09T18:50:10.797-03:00  INFO 33508 --- [StudyRats Global] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 3 class path changes (0 additions, 0 deletions, 3 modifications)
+2026-06-09T18:50:10.810-03:00  INFO 33508 --- [StudyRats Global] [       Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-09T18:50:10.824-03:00  INFO 33508 --- [StudyRats Global] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-09T18:50:10.836-03:00  INFO 33508 --- [StudyRats Global] [       Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:50:10.846-03:00  INFO 33508 --- [StudyRats Global] [       Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-06-09T18:50:10.854-03:00  INFO 33508 --- [StudyRats Global] [       Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:50:11.026-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:50:11.027-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:50:11.867-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:50:11.947-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 10 JPA repository interfaces.
+2026-06-09T18:50:12.092-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:50:12.095-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:50:12.095-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:50:12.131-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1100 ms
+2026-06-09T18:50:12.195-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-06-09T18:50:12.201-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@74006a1c
+2026-06-09T18:50:12.201-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-06-09T18:50:12.207-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:50:12.229-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.013s)
+2026-06-09T18:50:12.242-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:50:12.243-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:50:12.278-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:50:12.320-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:50:12.323-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:50:12.323-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:50:12.547-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T18:50:12.564-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:50:12.952-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-09T18:50:12.991-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: a3782bea-0f0c-4311-b20a-92cb32f2f15d
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-09T18:50:12.993-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-09T18:50:13.164-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-09T18:50:13.167-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Started StudyRatsApplication in 2.203 seconds (process running for 239.132)
+2026-06-09T18:50:13.168-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-09T18:50:14.701-03:00  INFO 33508 --- [StudyRats Global] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 9 class path changes (0 additions, 0 deletions, 9 modifications)
+2026-06-09T18:50:14.702-03:00  INFO 33508 --- [StudyRats Global] [       Thread-5] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-09T18:50:14.707-03:00  INFO 33508 --- [StudyRats Global] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-09T18:50:14.710-03:00  INFO 33508 --- [StudyRats Global] [       Thread-5] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:50:14.711-03:00  INFO 33508 --- [StudyRats Global] [       Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-06-09T18:50:14.713-03:00  INFO 33508 --- [StudyRats Global] [       Thread-5] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:50:14.804-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:50:14.804-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:50:15.139-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:50:15.197-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 10 JPA repository interfaces.
+2026-06-09T18:50:15.307-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:50:15.308-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:50:15.309-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:50:15.337-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 530 ms
+2026-06-09T18:50:15.380-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-06-09T18:50:15.385-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@77f1c589
+2026-06-09T18:50:15.385-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-06-09T18:50:15.389-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:50:15.408-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.011s)
+2026-06-09T18:50:15.419-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:50:15.419-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:50:15.453-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:50:15.491-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:50:15.495-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:50:15.496-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:50:15.701-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T18:50:15.715-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:50:16.155-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-09T18:50:16.197-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: fd3ad0a7-67a4-4524-9b4b-2432e1dbbc30
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-09T18:50:16.198-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-09T18:50:16.396-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-09T18:50:16.399-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Started StudyRatsApplication in 1.623 seconds (process running for 242.364)
+2026-06-09T18:50:16.400-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-09T18:51:20.988-03:00  INFO 33508 --- [StudyRats Global] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 169 class path changes (0 additions, 164 deletions, 5 modifications)
+2026-06-09T18:51:20.994-03:00  INFO 33508 --- [StudyRats Global] [       Thread-9] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-09T18:51:21.042-03:00  INFO 33508 --- [StudyRats Global] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-09T18:51:21.075-03:00  INFO 33508 --- [StudyRats Global] [       Thread-9] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:51:21.076-03:00  INFO 33508 --- [StudyRats Global] [       Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-06-09T18:51:21.083-03:00  INFO 33508 --- [StudyRats Global] [       Thread-9] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:51:21.301-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:51:21.307-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:51:22.518-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:51:22.772-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 251 ms. Found 2 JPA repository interfaces.
+2026-06-09T18:51:23.110-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:51:23.111-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:51:23.113-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:51:23.166-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1835 ms
+2026-06-09T18:51:23.379-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Starting...
+2026-06-09T18:51:23.407-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5851bdad
+2026-06-09T18:51:23.408-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Start completed.
+2026-06-09T18:51:23.418-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:51:23.497-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.060s)
+2026-06-09T18:51:23.520-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:51:23.521-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:51:23.711-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:51:23.895-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:51:23.913-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:51:23.917-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:51:23.947-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: com/studyrats/infrastructure/persistence/entity/GroupMemberEntity$GroupMemberEntityBuilder
+2026-06-09T18:51:23.948-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown initiated...
+2026-06-09T18:51:24.023-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-4 - Shutdown completed.
+2026-06-09T18:51:24.024-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-06-09T18:51:24.033-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-09T18:51:24.089-03:00 ERROR 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: com/studyrats/infrastructure/persistence/entity/GroupMemberEntity$GroupMemberEntityBuilder
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1817) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:603) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.6.jar:4.0.6]
+	at com.studyrats.StudyRatsApplication.main(StudyRatsApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.6.jar:4.0.6]
+Caused by: java.lang.NoClassDefFoundError: com/studyrats/infrastructure/persistence/entity/GroupMemberEntity$GroupMemberEntityBuilder
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method) ~[na:na]
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3580) ~[na:na]
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2678) ~[na:na]
+	at org.hibernate.models.internal.jdk.JdkClassDetails.getMethods(JdkClassDetails.java:216) ~[hibernate-models-1.0.1.jar:na]
+	at org.hibernate.boot.model.internal.InheritanceState.determineDefaultAccessType(InheritanceState.java:268) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.internal.InheritanceState.getElementsToProcess(InheritanceState.java:233) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.internal.InheritanceState.postProcess(InheritanceState.java:166) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.internal.EntityBinder.handleIdentifier(EntityBinder.java:371) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.internal.EntityBinder.bindEntityClass(EntityBinder.java:217) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.internal.AnnotationBinder.bindClass(AnnotationBinder.java:247) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.source.internal.annotations.AnnotationMetadataSourceProcessorImpl.processEntityHierarchies(AnnotationMetadataSourceProcessorImpl.java:167) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess$1.processEntityHierarchies(MetadataBuildingProcess.java:318) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.coordinateProcessors(MetadataBuildingProcess.java:352) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:201) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1392) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1472) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1454) ~[hibernate-core-7.2.12.Final.jar:7.2.12.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.0.7.jar:7.0.7]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.0.7.jar:7.0.7]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:436) ~[spring-orm-7.0.7.jar:7.0.7]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:411) ~[spring-orm-7.0.7.jar:7.0.7]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1864) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1813) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 18 common frames omitted
+Caused by: java.lang.ClassNotFoundException: com.studyrats.infrastructure.persistence.entity.GroupMemberEntity$GroupMemberEntityBuilder
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641) ~[na:na]
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188) ~[na:na]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[na:na]
+	at java.base/java.lang.Class.forName0(Native Method) ~[na:na]
+	at java.base/java.lang.Class.forName(Class.java:536) ~[na:na]
+	at java.base/java.lang.Class.forName(Class.java:515) ~[na:na]
+	at org.springframework.boot.devtools.restart.classloader.RestartClassLoader.loadClass(RestartClassLoader.java:123) ~[spring-boot-devtools-4.0.6.jar:4.0.6]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[na:na]
+	... 42 common frames omitted
+
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:51:27.282-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:51:27.282-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:51:27.676-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:51:27.753-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 74 ms. Found 10 JPA repository interfaces.
+2026-06-09T18:51:27.931-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:51:27.934-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:51:27.934-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:51:27.968-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 681 ms
+2026-06-09T18:51:28.050-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Starting...
+2026-06-09T18:51:28.057-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6aefd4ec
+2026-06-09T18:51:28.057-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Start completed.
+2026-06-09T18:51:28.063-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:51:28.091-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.016s)
+2026-06-09T18:51:28.101-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:51:28.104-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:51:28.149-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:51:28.201-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:51:28.206-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:51:28.208-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:51:28.438-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T18:51:28.455-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:51:28.815-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qualityMetricsService' defined in file [C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes\com\studyrats\application\service\QualityMetricsService.class]: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+2026-06-09T18:51:28.816-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:51:28.816-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown initiated...
+2026-06-09T18:51:28.821-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-5 - Shutdown completed.
+2026-06-09T18:51:28.823-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-06-09T18:51:28.827-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-09T18:51:28.830-03:00 ERROR 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qualityMetricsService' defined in file [C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes\com\studyrats\application\service\QualityMetricsService.class]: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1344) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1231) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:994) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.6.jar:4.0.6]
+	at com.studyrats.StudyRatsApplication.main(StudyRatsApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.6.jar:4.0.6]
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:102) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1338) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 22 common frames omitted
+Caused by: java.lang.NoSuchMethodException: com.studyrats.application.service.QualityMetricsService.<init>()
+	at java.base/java.lang.Class.getConstructor0(Class.java:3763) ~[na:na]
+	at java.base/java.lang.Class.getDeclaredConstructor(Class.java:2932) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:98) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 23 common frames omitted
+
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:51:32.427-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:51:32.427-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:51:32.838-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:51:32.933-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 92 ms. Found 10 JPA repository interfaces.
+2026-06-09T18:51:33.131-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:51:33.133-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:51:33.133-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:51:33.165-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 736 ms
+2026-06-09T18:51:33.246-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Starting...
+2026-06-09T18:51:33.254-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3b0fcbbf
+2026-06-09T18:51:33.254-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Start completed.
+2026-06-09T18:51:33.263-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:51:33.292-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.015s)
+2026-06-09T18:51:33.306-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:51:33.307-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:51:33.357-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:51:33.401-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:51:33.405-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:51:33.407-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:51:33.660-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T18:51:33.676-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:51:34.006-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qualityMetricsService' defined in file [C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes\com\studyrats\application\service\QualityMetricsService.class]: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+2026-06-09T18:51:34.007-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:51:34.007-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown initiated...
+2026-06-09T18:51:34.010-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-6 - Shutdown completed.
+2026-06-09T18:51:34.010-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-06-09T18:51:34.014-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-09T18:51:34.017-03:00 ERROR 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qualityMetricsService' defined in file [C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes\com\studyrats\application\service\QualityMetricsService.class]: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1344) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1231) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:994) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.6.jar:4.0.6]
+	at com.studyrats.StudyRatsApplication.main(StudyRatsApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.6.jar:4.0.6]
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:102) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1338) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 22 common frames omitted
+Caused by: java.lang.NoSuchMethodException: com.studyrats.application.service.QualityMetricsService.<init>()
+	at java.base/java.lang.Class.getConstructor0(Class.java:3763) ~[na:na]
+	at java.base/java.lang.Class.getDeclaredConstructor(Class.java:2932) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:98) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 23 common frames omitted
+
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:57:42.461-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:57:42.462-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:57:42.832-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:57:42.900-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 65 ms. Found 10 JPA repository interfaces.
+2026-06-09T18:57:43.056-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:57:43.059-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:57:43.059-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:57:43.085-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 620 ms
+2026-06-09T18:57:43.153-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Starting...
+2026-06-09T18:57:43.162-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7d26aa56
+2026-06-09T18:57:43.163-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Start completed.
+2026-06-09T18:57:43.169-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:57:43.192-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.013s)
+2026-06-09T18:57:43.200-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:57:43.201-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:57:43.242-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:57:43.287-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:57:43.290-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:57:43.291-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:57:43.455-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T18:57:43.467-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:57:43.704-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qualityMetricsService' defined in file [C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes\com\studyrats\application\service\QualityMetricsService.class]: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+2026-06-09T18:57:43.705-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:57:43.705-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown initiated...
+2026-06-09T18:57:43.708-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-7 - Shutdown completed.
+2026-06-09T18:57:43.708-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-06-09T18:57:43.711-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-09T18:57:43.715-03:00 ERROR 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qualityMetricsService' defined in file [C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes\com\studyrats\application\service\QualityMetricsService.class]: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1344) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1231) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:994) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.6.jar:4.0.6]
+	at com.studyrats.StudyRatsApplication.main(StudyRatsApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.6.jar:4.0.6]
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:102) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1338) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 22 common frames omitted
+Caused by: java.lang.NoSuchMethodException: com.studyrats.application.service.QualityMetricsService.<init>()
+	at java.base/java.lang.Class.getConstructor0(Class.java:3763) ~[na:na]
+	at java.base/java.lang.Class.getDeclaredConstructor(Class.java:2932) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:98) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 23 common frames omitted
+
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:57:53.862-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:57:53.862-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:57:54.081-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:57:54.084-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1 ms. Found 0 JPA repository interfaces.
+2026-06-09T18:57:54.186-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:57:54.187-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:57:54.187-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:57:54.211-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 347 ms
+2026-06-09T18:57:54.278-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Starting...
+2026-06-09T18:57:54.283-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@9c79338
+2026-06-09T18:57:54.284-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Start completed.
+2026-06-09T18:57:54.288-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:57:54.305-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.009s)
+2026-06-09T18:57:54.312-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:57:54.313-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:57:54.327-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:57:54.362-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:57:54.365-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:57:54.366-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:57:54.386-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T18:57:54.387-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:57:54.430-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-09T18:57:54.888-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 6b866c01-6b2c-47eb-b1c1-0908b7adcf61
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-09T18:57:54.914-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-09T18:57:55.050-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-09T18:57:55.056-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Started StudyRatsApplication in 1.225 seconds (process running for 701.022)
+2026-06-09T18:57:55.061-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+   FlywayAutoConfiguration.FlywayConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.jdbc.support.JdbcUtils' (OnClassCondition)
+      - @ConditionalOnMissingBean (types: org.flywaydb.core.Flyway; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   FlywayAutoConfiguration.FlywayConfiguration#flywayConnectionDetails matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.flyway.autoconfigure.FlywayConnectionDetails; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   FlywayAutoConfiguration.FlywayConfiguration#flywayInitializer matched:
+      - @ConditionalOnMissingBean (types: org.springframework.boot.flyway.autoconfigure.FlywayMigrationInitializer; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ServletWebSecurityAutoConfiguration.EnableWebSecurityConfiguration matched:
+      - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+      - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) did not find any beans (OnBeanCondition)
+
+   ServletWebSecurityAutoConfiguration.SecurityFilterChainConfiguration matched:
+      - AllNestedConditions 2 matched 0 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) did not find any beans; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
+
+
+Negative matches:
+-----------------
+
+    None
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2026-06-09T18:58:08.028-03:00  INFO 33508 --- [StudyRats Global] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 220 class path changes (220 additions, 0 deletions, 0 modifications)
+2026-06-09T18:58:08.030-03:00  INFO 33508 --- [StudyRats Global] [      Thread-13] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-09T18:58:08.035-03:00  INFO 33508 --- [StudyRats Global] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-09T18:58:08.037-03:00  INFO 33508 --- [StudyRats Global] [      Thread-13] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:58:08.038-03:00  INFO 33508 --- [StudyRats Global] [      Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown initiated...
+2026-06-09T18:58:08.039-03:00  INFO 33508 --- [StudyRats Global] [      Thread-13] com.zaxxer.hikari.HikariDataSource       : HikariPool-8 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T18:58:08.131-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T18:58:08.131-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T18:58:08.639-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T18:58:08.768-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 125 ms. Found 10 JPA repository interfaces.
+2026-06-09T18:58:09.155-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T18:58:09.156-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T18:58:09.156-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T18:58:09.185-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1051 ms
+2026-06-09T18:58:09.265-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Starting...
+2026-06-09T18:58:09.272-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-9 - Added connection com.mysql.cj.jdbc.ConnectionImpl@71a74c61
+2026-06-09T18:58:09.274-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Start completed.
+2026-06-09T18:58:09.281-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T18:58:09.320-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.024s)
+2026-06-09T18:58:09.334-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T18:58:09.335-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T18:58:09.391-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T18:58:09.453-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T18:58:09.457-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T18:58:09.458-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T18:58:09.701-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T18:58:09.713-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:58:10.017-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qualityMetricsService' defined in file [C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes\com\studyrats\application\service\QualityMetricsService.class]: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+2026-06-09T18:58:10.018-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T18:58:10.019-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown initiated...
+2026-06-09T18:58:10.024-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-9 - Shutdown completed.
+2026-06-09T18:58:10.026-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-06-09T18:58:10.030-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-06-09T18:58:10.033-03:00 ERROR 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'qualityMetricsService' defined in file [C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes\com\studyrats\application\service\QualityMetricsService.class]: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1344) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1231) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:565) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:525) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:196) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1218) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1184) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1121) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:994) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.7.jar:7.0.7]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143) ~[spring-boot-web-server-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:756) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:445) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:321) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1365) ~[spring-boot-4.0.6.jar:4.0.6]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1354) ~[spring-boot-4.0.6.jar:4.0.6]
+	at com.studyrats.StudyRatsApplication.main(StudyRatsApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:52) ~[spring-boot-devtools-4.0.6.jar:4.0.6]
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.studyrats.application.service.QualityMetricsService]: No default constructor found
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:102) ~[spring-beans-7.0.7.jar:7.0.7]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateBean(AbstractAutowireCapableBeanFactory.java:1338) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 22 common frames omitted
+Caused by: java.lang.NoSuchMethodException: com.studyrats.application.service.QualityMetricsService.<init>()
+	at java.base/java.lang.Class.getConstructor0(Class.java:3763) ~[na:na]
+	at java.base/java.lang.Class.getDeclaredConstructor(Class.java:2932) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:98) ~[spring-beans-7.0.7.jar:7.0.7]
+	... 23 common frames omitted
+
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T19:16:27.594-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T19:16:27.595-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T19:16:28.236-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T19:16:28.264-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 0 JPA repository interfaces.
+2026-06-09T19:16:28.520-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T19:16:28.525-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T19:16:28.526-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T19:16:28.565-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 955 ms
+2026-06-09T19:16:28.681-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Starting...
+2026-06-09T19:16:28.702-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-10 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6d5bd3a7
+2026-06-09T19:16:28.704-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Start completed.
+2026-06-09T19:16:28.713-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T19:16:28.752-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.017s)
+2026-06-09T19:16:28.767-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T19:16:28.769-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T19:16:28.818-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T19:16:28.889-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T19:16:28.894-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T19:16:28.895-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T19:16:28.933-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T19:16:28.934-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T19:16:29.023-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-09T19:16:29.326-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 3119cae8-dd03-44f9-8e01-1c029abbfc64
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-09T19:16:29.424-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-09T19:16:29.728-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-09T19:16:29.754-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Started StudyRatsApplication in 2.27 seconds (process running for 1815.721)
+2026-06-09T19:16:29.757-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-06-09T19:16:35.877-03:00  INFO 33508 --- [StudyRats Global] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 220 class path changes (220 additions, 0 deletions, 0 modifications)
+2026-06-09T19:16:35.880-03:00  INFO 33508 --- [StudyRats Global] [      Thread-29] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-09T19:16:35.889-03:00  INFO 33508 --- [StudyRats Global] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-09T19:16:35.892-03:00  INFO 33508 --- [StudyRats Global] [      Thread-29] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T19:16:35.895-03:00  INFO 33508 --- [StudyRats Global] [      Thread-29] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Shutdown initiated...
+2026-06-09T19:16:35.899-03:00  INFO 33508 --- [StudyRats Global] [      Thread-29] com.zaxxer.hikari.HikariDataSource       : HikariPool-10 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T19:16:36.030-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T19:16:36.031-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T19:16:36.716-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T19:16:36.822-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 103 ms. Found 10 JPA repository interfaces.
+2026-06-09T19:16:37.192-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T19:16:37.194-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T19:16:37.195-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T19:16:37.232-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1198 ms
+2026-06-09T19:16:37.317-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Starting...
+2026-06-09T19:16:37.325-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-11 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5bef3629
+2026-06-09T19:16:37.325-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Start completed.
+2026-06-09T19:16:37.333-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T19:16:37.368-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.018s)
+2026-06-09T19:16:37.388-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T19:16:37.390-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T19:16:37.440-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T19:16:37.488-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T19:16:37.491-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T19:16:37.492-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T19:16:37.856-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T19:16:37.883-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T19:16:38.421-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-09T19:16:38.475-03:00  WARN 33508 --- [StudyRats Global] [  restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: ae1e16a9-73eb-4e4f-92eb-828ed9558f50
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-09T19:16:38.476-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-09T19:16:38.751-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-09T19:16:38.754-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] com.studyrats.StudyRatsApplication       : Started StudyRatsApplication in 2.767 seconds (process running for 1824.722)
+2026-06-09T19:16:38.758-03:00  INFO 33508 --- [StudyRats Global] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+    None
+
+
+Negative matches:
+-----------------
+
+   FlywayAutoConfiguration.FlywayConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.flywaydb.core.Flyway; SearchStrategy: all) found beans of type 'org.flywaydb.core.Flyway' flyway (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.jdbc.support.JdbcUtils' (OnClassCondition)
+
+   ServletWebSecurityAutoConfiguration.EnableWebSecurityConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) found beans named springSecurityFilterChain (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+
+   ServletWebSecurityAutoConfiguration.SecurityFilterChainConfiguration:
+      Did not match:
+         - AllNestedConditions 1 matched 1 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) found beans of type 'org.springframework.security.web.SecurityFilterChain' securityFilterChain; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2026-06-09T19:21:06.878-03:00  INFO 33508 --- [StudyRats Global] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 221 class path changes (0 additions, 220 deletions, 1 modification)
+2026-06-09T19:21:06.884-03:00  INFO 33508 --- [StudyRats Global] [      Thread-36] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-09T19:21:06.895-03:00  INFO 33508 --- [StudyRats Global] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-09T19:21:06.900-03:00  INFO 33508 --- [StudyRats Global] [      Thread-36] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T19:21:06.902-03:00  INFO 33508 --- [StudyRats Global] [      Thread-36] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown initiated...
+2026-06-09T19:21:06.912-03:00  INFO 33508 --- [StudyRats Global] [      Thread-36] com.zaxxer.hikari.HikariDataSource       : HikariPool-11 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T19:21:07.084-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T19:21:07.085-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T19:21:07.526-03:00  INFO 33508 --- [Bora!] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T19:21:07.554-03:00  INFO 33508 --- [Bora!] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 0 JPA repository interfaces.
+2026-06-09T19:21:07.792-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T19:21:07.796-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T19:21:07.797-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T19:21:07.853-03:00  INFO 33508 --- [Bora!] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 762 ms
+2026-06-09T19:21:08.015-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Starting...
+2026-06-09T19:21:08.024-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-12 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1471d0df
+2026-06-09T19:21:08.025-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Start completed.
+2026-06-09T19:21:08.031-03:00  INFO 33508 --- [Bora!] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T19:21:08.059-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.014s)
+2026-06-09T19:21:08.068-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T19:21:08.069-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T19:21:08.116-03:00  INFO 33508 --- [Bora!] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T19:21:08.187-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T19:21:08.193-03:00  WARN 33508 --- [Bora!] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T19:21:08.195-03:00  INFO 33508 --- [Bora!] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T19:21:08.249-03:00  INFO 33508 --- [Bora!] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T19:21:08.252-03:00  INFO 33508 --- [Bora!] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T19:21:08.494-03:00  WARN 33508 --- [Bora!] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-09T19:21:08.794-03:00  WARN 33508 --- [Bora!] [  restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: bbb00f59-badc-4cfe-9f13-f50d46cdc3f8
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-09T19:21:08.823-03:00  INFO 33508 --- [Bora!] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-09T19:21:09.008-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-09T19:21:09.013-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.studyrats.StudyRatsApplication       : Started StudyRatsApplication in 1.994 seconds (process running for 2094.98)
+2026-06-09T19:21:17.241-03:00  INFO 33508 --- [Bora!] [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 220 class path changes (220 additions, 0 deletions, 0 modifications)
+2026-06-09T19:21:17.244-03:00  INFO 33508 --- [Bora!] [      Thread-40] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-06-09T19:21:17.258-03:00  INFO 33508 --- [Bora!] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-06-09T19:21:17.261-03:00  INFO 33508 --- [Bora!] [      Thread-40] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T19:21:17.263-03:00  INFO 33508 --- [Bora!] [      Thread-40] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown initiated...
+2026-06-09T19:21:17.269-03:00  INFO 33508 --- [Bora!] [      Thread-40] com.zaxxer.hikari.HikariDataSource       : HikariPool-12 - Shutdown completed.
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-06-09T19:21:17.382-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.studyrats.StudyRatsApplication       : Starting StudyRatsApplication using Java 21.0.11 with PID 33508 (C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats\target\classes started by diego in C:\Users\diego\OneDrive\Documentos\workspace-a3\studyrats)
+2026-06-09T19:21:17.382-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.studyrats.StudyRatsApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-06-09T19:21:17.865-03:00  INFO 33508 --- [Bora!] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-09T19:21:18.052-03:00  INFO 33508 --- [Bora!] [  restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 182 ms. Found 10 JPA repository interfaces.
+2026-06-09T19:21:18.712-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-06-09T19:21:18.716-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-06-09T19:21:18.716-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-09T19:21:18.801-03:00  INFO 33508 --- [Bora!] [  restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1416 ms
+2026-06-09T19:21:19.049-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Starting...
+2026-06-09T19:21:19.061-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-13 - Added connection com.mysql.cj.jdbc.ConnectionImpl@37869a26
+2026-06-09T19:21:19.061-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-13 - Start completed.
+2026-06-09T19:21:19.080-03:00  INFO 33508 --- [Bora!] [  restartedMain] org.flywaydb.core.FlywayExecutor         : Database: jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true (MySQL 8.0)
+2026-06-09T19:21:19.129-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.f.core.internal.command.DbValidate     : Successfully validated 6 migrations (execution time 00:00.021s)
+2026-06-09T19:21:19.145-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.f.core.internal.command.DbMigrate      : Current version of schema `db_studyrats`: 6
+2026-06-09T19:21:19.146-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.f.core.internal.command.DbMigrate      : Schema `db_studyrats` is up to date. No migration necessary.
+2026-06-09T19:21:19.195-03:00  INFO 33508 --- [Bora!] [  restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-06-09T19:21:19.261-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-09T19:21:19.264-03:00  WARN 33508 --- [Bora!] [  restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-09T19:21:19.265-03:00  INFO 33508 --- [Bora!] [  restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/db_studyrats?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.41
+	Default catalog/schema: db_studyrats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-06-09T19:21:19.710-03:00  INFO 33508 --- [Bora!] [  restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-06-09T19:21:19.743-03:00  INFO 33508 --- [Bora!] [  restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-09T19:21:20.842-03:00  WARN 33508 --- [Bora!] [  restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-06-09T19:21:20.934-03:00  WARN 33508 --- [Bora!] [  restartedMain] .s.a.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: fd6ff0b6-2d6c-43d5-81b6-47d3191b690a
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-06-09T19:21:20.941-03:00  INFO 33508 --- [Bora!] [  restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-06-09T19:21:21.396-03:00  INFO 33508 --- [Bora!] [  restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-06-09T19:21:21.403-03:00  INFO 33508 --- [Bora!] [  restartedMain] com.studyrats.StudyRatsApplication       : Started StudyRatsApplication in 4.055 seconds (process running for 2107.371)
+2026-06-09T19:21:21.408-03:00  INFO 33508 --- [Bora!] [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation delta:
+
+
+==========================
+CONDITION EVALUATION DELTA
+==========================
+
+
+Positive matches:
+-----------------
+
+    None
+
+
+Negative matches:
+-----------------
+
+   FlywayAutoConfiguration.FlywayConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (types: org.flywaydb.core.Flyway; SearchStrategy: all) found beans of type 'org.flywaydb.core.Flyway' flyway (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.jdbc.support.JdbcUtils' (OnClassCondition)
+
+   ServletWebSecurityAutoConfiguration.EnableWebSecurityConfiguration:
+      Did not match:
+         - @ConditionalOnMissingBean (names: springSecurityFilterChain; SearchStrategy: all) found beans named springSecurityFilterChain (OnBeanCondition)
+      Matched:
+         - @ConditionalOnClass found required class 'org.springframework.security.config.annotation.web.configuration.EnableWebSecurity' (OnClassCondition)
+
+   ServletWebSecurityAutoConfiguration.SecurityFilterChainConfiguration:
+      Did not match:
+         - AllNestedConditions 1 matched 1 did not; NestedCondition on DefaultWebSecurityCondition.Beans @ConditionalOnMissingBean (types: org.springframework.security.web.SecurityFilterChain; SearchStrategy: all) found beans of type 'org.springframework.security.web.SecurityFilterChain' securityFilterChain; NestedCondition on DefaultWebSecurityCondition.Classes @ConditionalOnClass found required classes 'org.springframework.security.web.SecurityFilterChain', 'org.springframework.security.config.annotation.web.builders.HttpSecurity' (DefaultWebSecurityCondition)
+
+
+Exclusions:
+-----------
+
+    None
+
+
+Unconditional classes:
+----------------------
+
+    None
+
+
+
+2026-06-09T19:22:01.881-03:00  INFO 33508 --- [Bora!] [nio-8080-exec-1] o.a.c.c.C.[Tomcat-5].[localhost].[/]     : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-09T19:22:01.881-03:00  INFO 33508 --- [Bora!] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-06-09T19:22:01.884-03:00  INFO 33508 --- [Bora!] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  36:07 min
+[INFO] Finished at: 2026-06-09T19:22:18-03:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.0.6:run (default-cli) on project studyrats: Process terminated with exit code: -1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
